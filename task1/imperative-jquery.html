@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperative Toggle(jQuery)</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .highlight {
+            background: yellow;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>jQuery Version (Imperative)</h2>
+
+    <button id="toggleBtn">Toggle Highlight</button>
+    <p id="paragraph">This paragraph will be highlighted.</p>
+
+    <script>
+        $("#toggleBtn").on("click", function () {
+            $("#paragraph").toggleClass("highlight");
+        });
+    </script>
+</body>
+
+</html>
