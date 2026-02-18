@@ -7,6 +7,8 @@
 # How to run project (қалай қосылады)
 Terminal арқылы react-counter папкасына кіріп:
 
+
+
 npm install  
 npm run dev
 
