@@ -1,5 +1,7 @@
 # Lab 1.2 — React Setup & Counter
 
+
+
 # Project structure (структурасы)
 - react-counter/ — Vite арқылы жасалған React проект
 - view_layer_explanation.txt — Task 3 үшін текст файл
